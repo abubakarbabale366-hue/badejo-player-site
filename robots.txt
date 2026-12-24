@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abubakarbabale366-hue.github.io/badejo-player-site/sitemap.xml
